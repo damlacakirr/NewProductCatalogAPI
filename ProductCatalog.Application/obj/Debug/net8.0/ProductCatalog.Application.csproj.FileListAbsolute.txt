@@ -1,0 +1,15 @@
+C:\ProductCatalogAPI\ProductCatalog.Application\bin\Debug\net8.0\ProductCatalog.Application.deps.json
+C:\ProductCatalogAPI\ProductCatalog.Application\bin\Debug\net8.0\ProductCatalog.Application.dll
+C:\ProductCatalogAPI\ProductCatalog.Application\bin\Debug\net8.0\ProductCatalog.Application.pdb
+C:\ProductCatalogAPI\ProductCatalog.Application\bin\Debug\net8.0\ProductCatalog.Domain.dll
+C:\ProductCatalogAPI\ProductCatalog.Application\bin\Debug\net8.0\ProductCatalog.Domain.pdb
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.csproj.AssemblyReference.cache
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.AssemblyInfoInputs.cache
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.AssemblyInfo.cs
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.csproj.CoreCompileInputs.cache
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductC.224523BD.Up2Date
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.dll
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\refint\ProductCatalog.Application.dll
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ProductCatalog.Application.pdb
+C:\ProductCatalogAPI\ProductCatalog.Application\obj\Debug\net8.0\ref\ProductCatalog.Application.dll
